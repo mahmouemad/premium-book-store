@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "price": 14.99,
+    "rating": 4.8,
+    "category": "Fiction",
+    "coverClass": "cover-2"
+  },
+  {
+    "id": 2,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 16.99,
+    "rating": 4.9,
+    "category": "Self-Help",
+    "coverClass": "cover-1"
+  },
+  {
+    "id": 3,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "price": 18.99,
+    "rating": 4.7,
+    "category": "Non-Fiction",
+    "coverClass": "cover-3"
+  },
+  {
+    "id": 4,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 12.99,
+    "rating": 4.9,
+    "category": "Classic",
+    "coverClass": "cover-4"
+  },
+  {
+    "id": 5,
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "price": 13.49,
+    "rating": 4.8,
+    "category": "Bestseller",
+    "coverClass": "cover-1"
+  },
+  {
+    "id": 6,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "price": 17.99,
+    "rating": 4.7,
+    "category": "Fiction",
+    "coverClass": "cover-3"
+  },
+  {
+    "id": 7,
+    "title": "1984",
+    "author": "George Orwell",
+    "price": 11.99,
+    "rating": 4.9,
+    "category": "Classic",
+    "coverClass": "cover-2"
+  },
+  {
+    "id": 8,
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "price": 15.99,
+    "rating": 4.8,
+    "category": "Bestseller",
+    "coverClass": "cover-4"
+  },
+  {
+    "id": 9,
+    "title": "Educated",
+    "author": "Tara Westover",
+    "price": 14.49,
+    "rating": 4.7,
+    "category": "Non-Fiction",
+    "coverClass": "cover-1"
+  },
+  {
+    "id": 10,
+    "title": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "price": 10.99,
+    "rating": 4.6,
+    "category": "Self-Help",
+    "coverClass": "cover-3"
+  },
+  {
+    "id": 11,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "price": 9.99,
+    "rating": 4.5,
+    "category": "Classic",
+    "coverClass": "cover-2"
+  },
+  {
+    "id": 12,
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "price": 19.99,
+    "rating": 4.9,
+    "category": "Bestseller",
+    "coverClass": "cover-4"
+  }
+]
